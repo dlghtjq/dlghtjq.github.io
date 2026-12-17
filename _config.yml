@@ -1,0 +1,3 @@
+# .well-known 폴더는 점(.)으로 시작해서 Jekyll이 기본으로 제외하므로 포함시킨다
+include:
+  - .well-known
