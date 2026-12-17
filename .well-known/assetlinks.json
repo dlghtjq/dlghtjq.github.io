@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dlghtjq.fretboards",
+      "sha256_cert_fingerprints": [
+        "47:79:CD:53:00:AF:72:38:70:93:EA:85:94:00:DB:40:04:3F:B2:C3:44:3C:22:EF:92:90:2E:45:0A:01:13:67"
+      ]
+    }
+  }
+]
